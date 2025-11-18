@@ -1,0 +1,11 @@
+html, body {
+  height: 100%; /* Ensure html and body take full viewport height */
+  margin: 0;   /* Remove default body margin */
+  overflow: hidden; /* Prevent scrollbars if canvas exceeds viewport */
+}
+
+body {
+  display: flex;             /* Enable Flexbox on the body */
+  justify-content: center;   /* Center items horizontally */
+  align-items: center;       /* Center items vertically */
+}
